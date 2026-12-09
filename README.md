@@ -8,7 +8,7 @@ For any other opensource projects (eg. webhook-multitool), open an issue in that
 
 Please open a new [issue for bugs](https://github.com/Uncover-it/bugs/issues/new?template=bug_report.md)
 
-## Vulnerbility report
+## Vulnerability report
 
 If you believe you have found a vulnerability in Uncover it, we encourage you to responsibly disclose this and **NOT open a public issue**. We will investigate all legitimate reports.
 
@@ -16,9 +16,9 @@ Our preference is that you make use of GitHub's private vulnerability reporting 
 
 ## Additional ways of reporting
 
-E-Mail: warfin@uncoverit.org or 144@uncoverit.org
+E-Mail: warfin@uncoverit.org or mel@uncoverit.org
 
 ---
-![Made with ❤️ by](https://img.shields.io/badge/Made%20with%20❤️%20by-144%20&%20WarFiN-ffffff?style=for-the-badge&color=bf0000)
+![Made with ❤️ by](https://img.shields.io/badge/Made%20with%20❤️%20by-mel%20&%20WarFiN-ffffff?style=for-the-badge&color=bf0000)
 
 © 2026 Uncover it. All rights reserved.
