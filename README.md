@@ -21,4 +21,4 @@ E-Mail: warfin@uncoverit.org or mel@uncoverit.org
 ---
 ![Made with ❤️ by](https://img.shields.io/badge/Made%20with%20❤️%20by-mel%20&%20WarFiN-ffffff?style=for-the-badge&color=bf0000)
 
-© 2026 Uncover it. All rights reserved.
+© 2027 Uncover it. All rights reserved.
